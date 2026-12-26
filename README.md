@@ -21,7 +21,7 @@ Convert and edit images, video, audio and PDF files by dropping them on a wheel.
 
 ## Tools I use
 
-| | |
+| Area | Tools |
 |---|---|
 | **Languages** | Python, JavaScript |
 | **Desktop** | PySide6, Electron, Inno Setup |
